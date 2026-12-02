@@ -37,3 +37,8 @@ def calculate_standard_deviation(scores):
         return 0
     variance = calculate_variance(scores)
     return variance ** 0.5
+
+def get_highest_grade(grades):
+    if not grades:
+        return None
+    return max(grades)
