@@ -49,3 +49,17 @@ def is_valid_grade(grade):
     if grade < 0 or grade > 100:
         return False
     return True
+
+def get_status(grade):
+    if not is_valid_grade(grade):
+        return "Invalid grade"
+    elif grade >= 90:
+        return "Excellent"
+    elif grade >= 80:
+        return "Good"
+    elif grade >= 70:
+        return "Average"
+    elif grade >= 60:
+        return "Pass"
+    else:
+        return "Fail"
