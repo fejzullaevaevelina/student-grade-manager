@@ -40,7 +40,7 @@ def index():
                 {% endfor %}
             </table>
             <h2>Statistics</h2>
-            <p>Number of Students: {{ count_students() }}</p>
+            <p>Number of Students: {{ students|length }}</p>
             <p>Average Grade: {{ average_grade() }}</p>
             <p>Highest Grade: {{ highest_grade() }}</p>
             <p>Passed Students: {{ passed_students_count() }}</p>
