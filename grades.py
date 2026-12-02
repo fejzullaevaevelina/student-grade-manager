@@ -1,9 +1,13 @@
 def calculate_average(scores):
+    if not scores:
+        return 0
     total = sum(scores)
     count = len(scores)
     return total / count
 
 def calculate_median(scores):
+    if not scores:
+        return 0
     sorted_scores = sorted(scores)
     count = len(sorted_scores)
     mid = count // 2
@@ -13,6 +17,8 @@ def calculate_median(scores):
         return sorted_scores[mid]
 
 def calculate_mode(scores):
+    if not scores:
+        return []
     from collections import Counter
     score_counts = Counter(scores)
     max_count = max(score_counts.values())
@@ -20,6 +26,8 @@ def calculate_mode(scores):
     return mode
 
 def calculate_variance(scores):
+    if not scores:
+        return 0
     mean = calculate_average(scores)
     variance = sum((x - mean) ** 2 for x in scores) / len(scores)
     return variance
