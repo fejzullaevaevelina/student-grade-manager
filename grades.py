@@ -16,4 +16,3 @@ def is_valid_grade(grade):
 def get_status(grade):
     if is_valid_grade(grade):
         return "Passed" if grade >= 60 else "Failed"
-    return "Invalid Grade"
