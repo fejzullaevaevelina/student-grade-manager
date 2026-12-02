@@ -95,5 +95,16 @@ def passed_students_count():
 def failed_students_count():
     return f"Failed Students: {len([student for student in students if get_status(student['grade']) == 'Failed'])}"
 
+
+@app.context_processor
+def inject_template_helpers():
+    return {
+        "count_students": count_students,
+        "average_grade": average_grade,
+        "highest_grade": highest_grade,
+        "passed_students_count": passed_students_count,
+        "failed_students_count": failed_students_count,
+    }
+
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
