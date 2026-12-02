@@ -40,5 +40,5 @@ def calculate_standard_deviation(scores):
 
 def get_highest_grade(grades):
     if not grades:
-        return None
+        return 0
     return max(grades)
