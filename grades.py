@@ -31,3 +31,9 @@ def calculate_variance(scores):
     mean = calculate_average(scores)
     variance = sum((x - mean) ** 2 for x in scores) / len(scores)
     return variance
+
+def calculate_standard_deviation(scores):
+    if not scores:
+        return 0
+    variance = calculate_variance(scores)
+    return variance ** 0.5
