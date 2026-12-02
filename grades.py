@@ -62,4 +62,4 @@ def get_status(grade):
     elif grade >= 60:
         return "Pass"
     else:
-        return "Fail"
+        return "Failed"
