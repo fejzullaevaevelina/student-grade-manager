@@ -42,3 +42,10 @@ def get_highest_grade(grades):
     if not grades:
         return 0
     return max(grades)
+
+def is_valid_grade(grade):
+    if not isinstance(grade, (int, float)):
+        return False
+    if grade < 0 or grade > 100:
+        return False
+    return True
