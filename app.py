@@ -59,14 +59,14 @@ def average_grade():
     if not students:
         return "No students registered."
     total_grade = sum(student['grade'] for student in students)
-    average_grade = total_grade / len(students)
+    average_grade = calculate_average(total_grade)
     return f"Average Grade: {average_grade:.2f}"
 
 @app.route('/highest_grade')
 def highest_grade():
     if not students:
         return "No students registered."
-    highest_grade = max(student['grade'] for student in students)
+    highest_grade = get_highest_grade(students)
     return f"Highest Grade: {highest_grade}"
 
 @app.route('/count_students')
