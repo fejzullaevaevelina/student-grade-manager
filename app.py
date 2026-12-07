@@ -1,4 +1,4 @@
-from flask import Flask, render_template_string, request, redirect
+from flask import Flask, render_template_string, request, redirect, jsonify
 
 app = Flask(__name__)
 
@@ -95,6 +95,9 @@ def passed_students_count():
 def failed_students_count():
     return f"Failed Students: {len([student for student in students if get_status(student['grade']) == 'Failed'])}"
 
+@app.route('/api/students')
+def api_students():
+    return jsonify(students)
 
 @app.context_processor
 def inject_template_helpers():
